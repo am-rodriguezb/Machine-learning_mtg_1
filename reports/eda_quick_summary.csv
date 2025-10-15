@@ -1,0 +1,9 @@
+,0
+raw_cards_shape,"(93643, 39)"
+raw_decks_shape,"(962, 7)"
+clean_cards_shape,"(29009, 43)"
+clean_decks_long_shape,"(25613, 10)"
+join_rate_decks_to_cards_pct,99.5
+mainboard_valid_pct,100.0
+dup_cards_by_key,0
+dup_decks_entries,0

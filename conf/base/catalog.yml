@@ -1,0 +1,23 @@
+raw_cards:
+  type: kedro_datasets.pandas.CSVDataset
+  filepath: data/01_raw/all_mtg_cards.csv
+  load_args:
+    low_memory: false   # evita DtypeWarning
+
+raw_decks:
+  type: kedro_datasets.pandas.CSVDataset
+  filepath: "data/01_raw/standard decks.csv"
+  load_args:
+    low_memory: false
+
+cards_clean_by_name:
+  type: kedro_datasets.pandas.ParquetDataset
+  filepath: data/03_primary/cards_clean_by_name.parquet
+  save_args:
+    index: false
+
+standard_decks_long:
+  type: kedro_datasets.pandas.ParquetDataset
+  filepath: data/03_primary/standard_decks_long.parquet
+  save_args:
+    index: false

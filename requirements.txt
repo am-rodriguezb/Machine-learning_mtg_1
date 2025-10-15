@@ -1,0 +1,14 @@
+ipython>=8.10
+jupyterlab>=3.0
+notebook
+kedro~=1.0.0
+kedro
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+pyyaml
+jinja2
+ipykernel
+kedro-datasets[pandas]
